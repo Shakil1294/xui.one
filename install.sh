@@ -46,7 +46,6 @@ sudo DEBIAN_FRONTEND=noninteractive apt-get -y install python2.7 python2.7-dev u
 sudo DEBIAN_FRONTEND=noninteractive apt-get -y install python2.8 python2.8-dev unzip >/dev/null 2>&1
 sudo DEBIAN_FRONTEND=noninteractive apt-get -y install python3 python3-dev unzip >/dev/null 2>&1
 cd /root
-wget https://files.padmaonline.net/Software/XUI_1.5.13.zip >/dev/null 2>&1
 unzip XUI_1.5.13.zip >/dev/null 2>&1
 wget https://raw.githubusercontent.com/amidevous/xui.one/master/install.python3 -O /root/install.python3 >/dev/null 2>&1
 python3 /root/install.python3
